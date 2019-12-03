@@ -21,12 +21,12 @@
 | 通用文字识别 | 免费使用 |           50000 次/天免费           | 不保证并发 |
 |  二维码识别  | 免费使用 | 剩余免费 1000 次 + 总量 4000 次赠送 | 不保证并发 |
 
-**API Key**: rmMynojL9KapDOikDTgKlImy
+**API Key**: rmMynojL9KapDOikDTgKlImy<br>
 **Secret Key**: 3QKoI1E56u16tEMdwBnpXSPNezdoZWFD
 
 ## Tencent Youtu
 
 ### https://open.youtu.qq.com/#/open
 
-**APPID**: 2124810247
+**APPID**: 2124810247<br>
 **APPKEY**: OUd1lpQk4yqp9vSs
