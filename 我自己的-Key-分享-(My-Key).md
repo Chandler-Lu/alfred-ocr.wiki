@@ -26,7 +26,7 @@
 
 ## Tencent Youtu
 
-### https://open.youtu.qq.com/#/open
+### https://ai.qq.com/product/ocr.shtml#common
 
 **APPID**: 2124810247<br>
 **APPKEY**: OUd1lpQk4yqp9vSs
