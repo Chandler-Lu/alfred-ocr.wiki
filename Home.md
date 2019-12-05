@@ -1,1 +1,17 @@
-Welcome to the alfred-ocr wiki!
+## 这是什么
+
+[Alfred](https://www.alfredapp.com) 是 macOS 平台一个效率软件，其 Workflow 功能可以使用户以极低的成本调用或编写属于自己的工作流，通过工作流替换重复的任务，以提高工作效率。
+
+[OCR](https://en.wikipedia.org/wiki/Optical_character_recognition)，即光学字符识别，对文本资料的图像文件进行分析识别处理以获取可用于编辑的文字。
+
+## 为什么做
+
+虽然已经有很多大佬做过类似的 workflow，但是依然存在一些痛点没能解决，如近似于独立软件的使用方式、多接口、语言及段落优化等；而作为一个 All in One 用户，又不想为此多开一个软件，故自制了本 workflow。
+
+## 为什么用 Python
+
+虽然 Python3 对于新手来说，存在部署环境较为麻烦的问题。但鉴于能力有限，同时未来有移植 [uTools](https://u.tools) 或 [Quicker](https://getquicker.net) 的计划，故选用 Python3 完成。
+
+## 费用如何
+
+截止至今天（2019年12月5日），部分大厂的接口（如百度，腾讯优图等）在有限的调用次数内均免费，如百度提供了 50000 次/天的免费调用额度，足够正常使用。
