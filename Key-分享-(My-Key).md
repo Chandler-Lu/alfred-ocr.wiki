@@ -12,9 +12,7 @@
 - 仅支持在本人应用内使用，严禁用于他人应用；一经发现滥用，立即收回。
 - 不解决任何诸如“如何填写 Key”或其同类问题。
 
-## Baidu AI
-
-### https://console.bce.baidu.com/ai
+## [Baidu AI (百度)](https://ai.baidu.com/tech/ocr)
 
 |     API      |   状态   |             调用量限制              |  QPS 限制  |
 | :----------: | :------: | :---------------------------------: | :--------: |
@@ -24,9 +22,7 @@
 **API Key**: rmMynojL9KapDOikDTgKlImy<br>
 **Secret Key**: 3QKoI1E56u16tEMdwBnpXSPNezdoZWFD
 
-## Tencent Youtu
-
-### https://ai.qq.com/product/ocr.shtml#common
+## [Tencent Youtu (腾讯优图)](https://ai.qq.com/product/ocr.shtml#common)
 
 **APPID**: 2124810247<br>
 **APPKEY**: OUd1lpQk4yqp9vSs
