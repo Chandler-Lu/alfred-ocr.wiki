@@ -2,6 +2,8 @@
 
 [Alfred](https://www.alfredapp.com) 是 macOS 平台一个效率软件，其 Workflow 功能可以使用户以极低的成本调用或编写属于自己的工作流，通过工作流替换重复的任务，以提高工作效率。
 
+[Quicker](https://getquicker.net/Share/Recent) 是 Windows 平台的一个工作流软件。
+
 [OCR](https://en.wikipedia.org/wiki/Optical_character_recognition)，即光学字符识别，对文本资料的图像文件进行分析识别处理以获取可用于编辑的文字。
 
 ## 为什么做
@@ -10,7 +12,7 @@
 
 ## 为什么用 Python
 
-虽然 Python3 对于新手来说，存在部署环境较为麻烦的问题。但鉴于能力有限，同时未来有移植 [uTools](https://u.tools) 或 [Quicker](https://getquicker.net) 的计划，故选用 Python3 完成。
+虽然 Python3 对于新手来说，存在部署环境较为麻烦的问题。但鉴于能力有限，且为了让源码多平台可用，故选用 Python3 完成。
 
 ## 费用如何
 
