@@ -19,7 +19,7 @@ call conda activate ocr
 call cnocr serve -p 8501
 ```
 
-3. 下载 NSSM (http://nssm.cc/builds)，进入 NSSM 所在文件夹，以管理员模式启动 CMD，输入 `./nssm.exe install CNOCR_API`
+3. 下载 NSSM ( http://nssm.cc/builds )，进入 NSSM 所在文件夹，以管理员模式启动 CMD，输入 `./nssm.exe install CNOCR_API`
 
 4. 选择 `start.bat` 文件，并安装服务。
 
