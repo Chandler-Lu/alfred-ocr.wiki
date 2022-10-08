@@ -1,3 +1,11 @@
+### 4.9.2
+
+1. 支持 CNOCR 基于 FastAPI 的 HTTP [服务模式](https://github.com/breezedeus/cnocr#http%E6%9C%8D%E5%8A%A1)，您可以使用[此方法](https://github.com/Chandler-Lu/alfred-ocr/wiki/Q&A#启用-cnocr-的-fastapi-服务模式-windows)注册 Windows 服务。
+
+### 4.9.1
+
+1. 修复新版 CNOCR 的输出问题（因没有 mac 设备，只更新了源码）。
+
 ### 4.4
 
 - 修复 python 3.8 的报错问题，感谢 [LucasZhan](https://github.com/LucasZhan) 报告并帮助测试；
