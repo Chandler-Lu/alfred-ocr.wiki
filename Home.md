@@ -26,5 +26,5 @@
 ![](https://user-images.githubusercontent.com/18322610/194709790-c4eab0ca-46fa-4de0-9143-084161517669.png)
 
 ### 不知道哪位大佬发现新世界，随后一发不可收拾
-![1](https://user-images.githubusercontent.com/18322610/194709858-7d030930-d303-482e-a6f1-ed0d59538fe4.jpg)
-![Snipaste_2022-10-08_21-25-31](https://user-images.githubusercontent.com/18322610/194709864-fa1fd404-ea0b-4b61-9f90-83386188a9dd.png)
+![](https://user-images.githubusercontent.com/18322610/194709864-fa1fd404-ea0b-4b61-9f90-83386188a9dd.png)
+![](https://user-images.githubusercontent.com/18322610/194709858-7d030930-d303-482e-a6f1-ed0d59538fe4.jpg)
